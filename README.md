@@ -16,3 +16,4 @@ Contact: ryvko.support@gmail.com
 [Support & Assistance](support.html)
 
 [Terms of Use](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
+[Privacy Policy / Politique de confidentialité](privacy.html)
